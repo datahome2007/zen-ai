@@ -1,9 +1,12 @@
 <p align="center">
-  <img src="" width="120">
+  <img src="https://www.image2url.com/r2/default/images/1797719504615-c5d7ac46-a942-45a3-8ae4-4b38853bcd92.png" width="120">
 </p>
 
-> [!Creators: Theosntn]
-> [!No collabs]
+> Creators: Theosntn
+
+> No collabs
+
+> App by Theosntn
 # zen-ai
 Zen is a AI how is based off of Claude.
 # Codes
